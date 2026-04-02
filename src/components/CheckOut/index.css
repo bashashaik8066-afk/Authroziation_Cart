@@ -1,0 +1,25 @@
+.checkout-form {
+  width: 300px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.checkout-form button {
+  background: green;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+.checkout-form p {
+  color: red;
+  font-size: 12px;
+}
